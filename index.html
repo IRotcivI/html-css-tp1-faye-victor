@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <title>Accueil</title>
@@ -7,7 +7,7 @@
 </head>
 <body>
 <div class="top">
-  <div class="logo"><img src="https://picsum.photos/id/24/80/80" width="40" height="40"> Médiathèque des Tilleuls</div>
+  <div class="logo"><img src="https://picsum.photos/id/24/80/80" alt="Logo du site" width="40" height="40"> Médiathèque des Tilleuls</div>
   <div class="menu">
     <span class="menu-item" onclick="location.href='#'">Accueil</span>
     <span class="menu-item" onclick="location.href='#agenda'">Agenda</span>
@@ -26,21 +26,21 @@
   <h3 id="agenda">Agenda</h3>
   <div class="events">
     <div class="event">
-      <img src="https://picsum.photos/id/1073/400/250">
+      <img src="https://picsum.photos/id/1073/400/250" alt="Image de l'événement">
       <h5>Club lecture ados</h5>
       <div class="date">12/12 - 14h</div>
       <div class="small">Venez partager vos coups de cœur du mois. Goûter offert.</div>
       <a href="#">Cliquez ici</a>
     </div>
     <div class="event">
-      <img src="https://picsum.photos/id/96/400/250">
+      <img src="https://picsum.photos/id/96/400/250" alt="Image de l'événement">
       <h5>Tournoi de jeux vidéo</h5>
       <div class="date">19/12 - 15h</div>
       <div class="small">Course de karts en équipes de deux, dès 8 ans. Inscription sur place.</div>
       <a href="#">Cliquez ici</a>
     </div>
     <div class="event">
-      <img src="https://picsum.photos/id/1080/400/250">
+      <img src="https://picsum.photos/id/1080/400/250" alt="Image de l'événement">
       <h5>Conte de Noël</h5>
       <div class="date">23/12 - 10h30</div>
       <div class="small">Lecture contée pour les 3-6 ans, avec Lucie, notre bibliothécaire.</div>
@@ -50,13 +50,13 @@
 
   <h1 id="workshops">Inscription à un atelier</h1>
   <div class="form">
-    <input type="text" placeholder="Nom">
-    <input type="text" placeholder="Email">
-    <input type="text" placeholder="Téléphone">
+    <input type="text" title="nom" placeholder="Nom">
+    <input type="text" title="email" placeholder="Email">
+    <input type="text" title="téléphone" placeholder="Téléphone">
     <div class="small">Atelier :</div>
-    <input type="radio" name="workshop"> Initiation au numérique
-    <input type="radio" name="workshop"> Écriture créative
-    <input type="radio" name="workshop"> Fabrication de jeux de société
+    <input type="radio" title="workshop" name="workshop"> Initiation au numérique
+    <input type="radio" title="workshop" name="workshop"> Écriture créative
+    <input type="radio" title="workshop" name="workshop"> Fabrication de jeux de société
     <div class="error" style="display:none">Erreur</div>
     <div class="btn" onclick="submitForm()">Envoyer</div>
   </div>
@@ -74,7 +74,7 @@
 
 <div class="footer">
   <div>© Médiathèque des Tilleuls - <span onclick="location.href='#'">Mentions légales</span></div>
-  <div class="social"><img src="https://picsum.photos/id/40/32/32" width="16" height="16"> <img src="https://picsum.photos/id/64/32/32" width="16" height="16"></div>
+  <div class="social"><img src="https://picsum.photos/id/40/32/32" alt="Photo des réseaux sociaux du site" width="24" height="24"> <img src="https://picsum.photos/id/64/32/32" alt="Photo des réseaux sociaux du site" width="24" height="24"></div>
 </div>
 <script src="js/script.js"></script>
 </body>
